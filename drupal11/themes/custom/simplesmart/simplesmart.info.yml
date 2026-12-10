@@ -1,0 +1,18 @@
+name: Simple Smart Classy Version
+type: theme
+description: "A sleek & practical theme for curious minds."
+core_version_requirement: ^10 || ^11
+core: 10.x
+base theme: classy
+screenshot: sshot.png
+regions:
+  header: Header
+  simplesmartmenu: Navigation
+  content: Content
+  footer: Footer
+  page_top: Page top
+  page_bottom: Page bottom
+
+  libraries:
+    - simplesmart/global-css
+   
